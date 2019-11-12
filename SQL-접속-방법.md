@@ -1,4 +1,4 @@
-##SQL에 접속해봅시다.
+## SQL에 접속해봅시다.
 
 1. HeidiSQL 설치해주세요. 홈페이지 주소 : https://www.heidisql.com/download.php
 
